@@ -1,5 +1,7 @@
 # 2026 Global Tech & SaaS Email Security, AI-Search (GEO) & Hiring Benchmark
 
+**Try it live:** audit any domain for GEO & AI-search readiness and email security, benchmarked against these 621 companies → [saas-audit-tools.minjae-nova.workers.dev](https://saas-audit-tools.minjae-nova.workers.dev)
+
 **621 verified technology and SaaS companies × 78 measured signals.** A point-in-time benchmark of email authentication (DMARC, SPF, DKIM, MTA-STS, TLS-RPT, BIMI), AI-search / generative engine optimization readiness (`llms.txt`, AI-crawler robots.txt policy, JSON-LD, sitemaps), and live hiring on public ATS boards.
 
 Snapshot date: **2026-12-25** (all pillar checks ran between 2026-12-25 11:57 and 2026-12-25 12:09 UTC). Every statistic in this report is computed directly from the verified dataset; nothing is estimated, modeled, or imputed. Missing measurements are left empty and excluded from the denominator of the statistic they belong to.
